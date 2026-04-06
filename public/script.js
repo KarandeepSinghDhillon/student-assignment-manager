@@ -1,3 +1,4 @@
+// Load assignments from backend
 // Get the form and list elements from HTML
 const form = document.getElementById("form");
 const list = document.getElementById("list");
