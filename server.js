@@ -1,3 +1,4 @@
+// Start server
 // Import required modules
 const express = require("express"); // used to create server
 const path = require("path");       // used to handle file paths
@@ -131,6 +132,7 @@ app.put("/api/assignments/:id", (req, res) => {
 });
 
 // Start server
+// Application starts here and listens on port 3000
 app.listen(PORT, () => {
   console.log(`Server running at http://localhost:${PORT}`);
 });
