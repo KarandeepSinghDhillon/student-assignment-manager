@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- This sets character encoding so text shows properly -->
+  <meta charset="UTF-8" />
+
+  <!-- This makes the page responsive on mobile and different screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Title shown in browser tab -->
+  <title>Student Assignment Manager</title>
+
+  <!-- Linking external CSS file for styling -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Main container to keep everything centered -->
+  <div class="container">
+
+    <!-- Main heading of the page -->
+    <h1>Student Assignment Manager</h1>
+
+    <!-- Small description below heading -->
+    <p class="subtitle">Organize your assignments in one place</p>
+
+    <!-- Form section where user adds assignments -->
+    <div class="form-card">
+
+      <!-- Form to take input from user -->
+      <form id="form">
+
+        <!-- First row of inputs -->
+        <div class="input-group">
+
+          <!-- Input for course name -->
+          <input type="text" id="course" placeholder="Course Name" required />
+
+          <!-- Input for assignment title -->
+          <input type="text" id="title" placeholder="Assignment Title" required />
+        </div>
+
+        <!-- Second row of inputs -->
+        <div class="input-group">
+
+          <!-- Input for due date -->
+          <input type="date" id="dueDate" required />
+
+          <!-- Dropdown to select priority -->
+          <select id="priority" required>
+            <option value="">Select Priority</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+          </select>
+        </div>
+
+        <!-- Button to submit the form -->
+        <button type="submit" class="add-btn">Add Assignment</button>
+
+      </form>
+    </div>
+
+    <!-- This div will show all assignments dynamically using JavaScript -->
+    <div id="list" class="assignment-list"></div>
+
+  </div>
+
+  <!-- Linking JavaScript file -->
+  <script src="script.js"></script>
+
+</body>
+</html>

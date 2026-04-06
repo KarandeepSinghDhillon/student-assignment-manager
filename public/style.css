@@ -1,0 +1,230 @@
+/* Reset default browser styles (remove extra spacing) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styling (background and main text) */
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+
+  /* Gradient background for modern look */
+  background: linear-gradient(135deg, #4f46e5, #7c3aed, #2563eb);
+
+  padding: 40px 15px;
+  color: #222;
+}
+
+/* Main container to center content */
+.container {
+  max-width: 950px;
+  margin: auto;
+}
+
+/* Main heading style */
+h1 {
+  text-align: center;
+  color: white;
+  margin-bottom: 8px;
+  font-size: 36px;
+}
+
+/* Subtitle text under heading */
+.subtitle {
+  text-align: center;
+  color: #e5e7eb;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+/* Card for form section */
+.form-card {
+  background: rgba(255, 255, 255, 0.97); /* light white background */
+  padding: 25px;
+  border-radius: 20px;
+
+  /* shadow to give depth */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+
+  margin-bottom: 30px;
+}
+
+/* Group inputs in two columns */
+.input-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two equal columns */
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+/* Style for input fields, dropdown and buttons */
+input,
+select,
+button {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 12px;
+  font-size: 15px;
+}
+
+/* Input and select border styling */
+input,
+select {
+  border: 1px solid #d1d5db;
+  outline: none;
+}
+
+/* Change border color when user clicks input */
+input:focus,
+select:focus {
+  border-color: #4f46e5;
+}
+
+/* Add button styling */
+.add-btn {
+  border: none;
+
+  /* gradient color for button */
+  background: linear-gradient(135deg, #2563eb, #06b6d4);
+
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+
+  /* smooth animation */
+  transition: 0.3s;
+}
+
+/* Button hover effect */
+.add-btn:hover {
+  transform: translateY(-2px); /* small lift effect */
+  opacity: 0.95;
+}
+
+/* Assignment list container */
+.assignment-list {
+  display: grid;
+  gap: 20px;
+}
+
+/* Each assignment card */
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+
+  /* shadow for card */
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+
+  /* left colored border */
+  border-left: 8px solid #4f46e5;
+}
+
+/* Title inside card */
+.card h3 {
+  margin-bottom: 10px;
+  color: #1f2937;
+  font-size: 22px;
+}
+
+/* Text inside card */
+.card p {
+  margin: 7px 0;
+  color: #374151;
+}
+
+/* Status text (common style) */
+.status {
+  font-weight: bold;
+}
+
+/* Completed task color (green) */
+.completed {
+  color: #15803d;
+}
+
+/* Pending task color (red) */
+.pending {
+  color: #dc2626;
+}
+
+/* Priority colors */
+.priority-high {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.priority-medium {
+  color: #ea580c;
+  font-weight: bold;
+}
+
+.priority-low {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+/* Buttons group inside card */
+.btn-group {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Buttons inside card */
+.btn-group button {
+  flex: 1;
+  min-width: 120px;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+
+  /* smooth animation */
+  transition: 0.3s;
+}
+
+/* Complete button style */
+.complete-btn {
+  background: linear-gradient(135deg, #16a34a, #22c55e);
+}
+
+/* Complete button hover */
+.complete-btn:hover {
+  opacity: 0.92;
+}
+
+/* Delete button style */
+.delete-btn {
+  background: linear-gradient(135deg, #dc2626, #f97316);
+}
+
+/* Delete button hover */
+.delete-btn:hover {
+  opacity: 0.92;
+}
+
+/* Message when no assignments exist */
+.empty-message {
+  text-align: center;
+  color: white;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+/* Responsive design for small screens */
+@media (max-width: 700px) {
+
+  /* Change to single column on small screen */
+  .input-group {
+    grid-template-columns: 1fr;
+  }
+
+  /* Reduce heading size */
+  h1 {
+    font-size: 28px;
+  }
+}
